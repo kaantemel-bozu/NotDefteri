@@ -1,0 +1,21 @@
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe.config
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).pdb
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.AssemblyReference.cache
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\_10ATP_3403_Kaan_Temel_BOZU__Not_Defteri_.Form1.resources
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\_10ATP_3403_Kaan_Temel_BOZU__Not_Defteri_.Properties.Resources.resources
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.GenerateResource.cache
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.CoreCompileInputs.cache
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).pdb
+C:\Users\kaanb\source\repos\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe.config
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe.config
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\bin\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).pdb
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.AssemblyReference.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\_10ATP_3403_Kaan_Temel_BOZU__Not_Defteri_.Properties.Resources.resources
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.GenerateResource.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).csproj.CoreCompileInputs.cache
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).exe
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri).pdb
+D:\Kaan Temel BOZU\NTP\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\10ATP_3403_Kaan_Temel_BOZU_(Not_Defteri)\obj\Debug\_10ATP_3403_Kaan_Temel_BOZU__Not_Defteri_.NotDefteri.resources
